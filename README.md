@@ -10,7 +10,7 @@ I build control systems, robots and software. At Purdue Orbital I lead the Guida
 
 | Project | What it is | Built with |
 |---|---|---|
-| [Triple inverted pendulum](https://github.com/dmack6/triple-inverted-pendulum) | Parametric 3D-printed parts for a cart that balances three free-swinging links with one motor. In progress: one link balances on hardware so far. | OpenSCAD, ESP32, AS5600 encoders |
+| [Triple inverted pendulum](https://github.com/dmack6/triple-inverted-pendulum) | Firmware, control design, simulator and 3D-printed parts for a cart that balances three free-swinging links with one motor. In progress: one link balances on hardware so far. | C++, Python, JavaScript, ESP32-S3, OpenSCAD |
 | [ReelParty](https://github.com/dmack6/ReelParty) | Web app where friends collect Instagram Reels in a locked vault, then watch them together on a TV with phone remotes. | Next.js, TypeScript, Supabase |
 | [Erdős Problem 770(iii)](https://github.com/dmack6/erdos-770-lean) | Machine-checked arithmetic reduction for my preprint. | Lean 4 |
 | [dillonmackenzie.com](https://github.com/dmack6/dillonmackenzie.com) | Published files for my portfolio, with interactive 3D scenes. | Next.js |
